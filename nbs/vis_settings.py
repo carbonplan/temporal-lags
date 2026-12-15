@@ -15,11 +15,11 @@ flux_types = {
 
 lag_colors = {
     "baseline": "black",
-    "instant-removal-offsetting": "#F7DC9C",  #'#D98C00',#
-    "physical-delay-offsetting": "#FE648D",
+    "instant-removal-offsetting": "#555555",  #'#D98C00',#
+    "physical-delay-offsetting": "#0072B2",
     "counterfactual-delay-offsetting": "#EB6E6C",
-    "accelerated-emissions-offsetting": "#C23B22",
-    "upfront-embodied-offsetting": "#F27234",
+    "accelerated-emissions-offsetting": "#D55E00",
+    "upfront-embodied-offsetting": "#E69F00",
 }
 
 line_labels = {
