@@ -55,6 +55,8 @@ Run the notebooks in the `nbs/` directory in numbered order. The `0_` prefixed n
 4. `1_Run_FaIR_for_figure_4.ipynb`: runs FaIR for the continuous deployment experiments
 5. `Figure_1.ipynb` through `Figure_4.ipynb`: generates the manuscript figures
 
+The scripts in `revision/` run the lag sensitivity analysis (Table S3, Figs S3 to S6): delay length and shape, accelerated-emissions fraction and embodied-emissions payback over the ranges in Table 2, plus a zero-emissions versus constant-concentration comparison. Run them in numbered order from inside `revision/`; see [`revision/METHODS.md`](revision/METHODS.md) for parameter choices, validation and caveats.
+
 ### expected output
 
 Running the notebooks reproduces Figures 1–4 and Table S1 from the manuscript. Figures are rendered inline in the notebooks and saved in `/temporal-lags/figures/`
@@ -79,6 +81,7 @@ To reproduce all quantitative results in the manuscript, run the notebooks in `n
 - `data/original/` — original SSP1-2.6 emissions input files for FaIR
 - `data/modified/` — modified emissions inputs with lagged CDR profiles applied
 - `data/outputs/` — FaIR model output data
+- `revision/outputs/tables/` — summary tables from the sensitivity runs, sufficient to redraw Figs S3 to S6
 
 ## license
 
